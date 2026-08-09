@@ -29,8 +29,8 @@ func main(){
 
 
 ## Social 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aankunaifi/)
 
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/aankunaifi/)
 
 
  I love to interact with interesting people, so feel free to say hi :)
