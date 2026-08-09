@@ -1,11 +1,14 @@
-## Hi there <img src="https://githubusercontent.com" width="35" height="35" alt="Waving Hand"> My Name is ANTONY
+## Hi there Name is ANTONY
 ###  im a DevOps/Cloud engineer 
 
-## 🔭 I’m currently working on ...
+### 🌱 I’m currently learning 
+- MicroVM
+- Kubernetes Security
+- Deep Learning
+- LLM 
+- AI Agents
 
-
-## 🌱 I’m currently learning ...
-
+<!-- ### 🔭 I’m currently working on  -->
 
 ```go
 package main 
@@ -14,11 +17,20 @@ const Name string = "Antony"
 
 func main(){
     Role := "DevOps Engineer"
+    Pronoun := []string{"he", "him"}
     Language := []string{"id_ID", "en_US"}
-
+    Tools  := []string{"Docker", "Kubernetes", "Terraform", }
+    Programming_Languange := []string{"Bash","Python", "Javascript", "Typescript", "Golang", "HTML", "CSS"}
+    Hobbies := []string{
+      "Fashion", "Geopolitics", "Keyboard",
+    }
 }
 ```
 
 
 ## Social 
 
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/aankunaifi/)
+
+
+ I love to interact with interesting people, so feel free to say hi :)
